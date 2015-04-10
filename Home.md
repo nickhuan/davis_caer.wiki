@@ -16,5 +16,7 @@ Steps:
 3. Run davis_caer_ros:  
 
 
+    rosrun rviz rviz
+
      rosrun davis_caer davis_caer
 
