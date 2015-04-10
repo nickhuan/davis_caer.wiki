@@ -1,22 +1,18 @@
 Welcome to the davis_caer_ros wiki!
   
 Steps:  
-1. Run caer program:  
+1. Run caer program  
 
 
     ./caer in caer trunk directory
 
   
-2. Open ROS master:   
+2. Open ROS master  
+
+    roscore
 
 
-     roscore
+3. Run davis_caer_ros  
 
-
-3. Run davis_caer_ros:  
-
-
-    rosrun rviz rviz
-
-     rosrun davis_caer davis_caer
+    rosrun davis_caer davis_caer
 
