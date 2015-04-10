@@ -7,8 +7,8 @@ Steps:
   
 2. Open ROS master:   
   
-    roscore;  
+     roscore;  
   
 3. Run davis_caer_ros:  
   
-    rosrun davis_caer davis_caer. 
+     rosrun davis_caer davis_caer. 
